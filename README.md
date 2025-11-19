@@ -1,6 +1,9 @@
 # 🌍 Climate Change Data Analysis & Sea Level Rise Prediction
 *A Data Science Project using Machine Learning & Exploratory Analysis*
 
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](...)
+[![Colab](https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](...)
+
 ---
 
 ## 📌 Overview
